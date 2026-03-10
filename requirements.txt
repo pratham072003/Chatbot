@@ -1,0 +1,8 @@
+flask
+flask-cors
+nltk
+tensorflow     # use the standard `tensorflow` package on Windows (CPU or GPU as appropriate)
+numpy
+selenium
+webdriver-manager
+wikipedia
